@@ -1,0 +1,17 @@
+name: Validate JSON
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Validate JSON files
+        run: find . -type f -name '*.json' -not -path './.git/*' -print0 | xargs -0 -r -n1 jq empty
