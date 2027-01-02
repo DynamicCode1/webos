@@ -78,5 +78,10 @@
   "name": "Web OS",
   "image": "images/webos.svg",
   "url": "https://os.shivam.click"
+  },
+  {
+    "name": "My Childhood PC",
+    "image": "https://img.childhoodpc.com/s_4q1d671b5r130d/icon-96.b0ac990949.png",
+    "url": "https://childhoodpc.com/"
   }
 ]
